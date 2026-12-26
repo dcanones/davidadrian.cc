@@ -31,7 +31,7 @@ I'm currently CTO of a group of three tech companies with presence in Spain and 
 - **DataMarket:** DaaS (Data as a Service) platform revolutionizing data access in Spain, with clients like Burger King and Mahou San Miguel.
 - **FEN Technology:** Deep-tech consultancy specializing in R&D funding for innovation in Europe and the United States.
 
-Industrial Engineer with an MBA. I bridge the gap between algorithmic complexity and business strategy — from developing predictive models in critical sectors (energy, healthcare, telco) to leading organizations that deploy AI at scale.
+Industrial Engineer with an MBA. I bridge the gap between algorithmic complexity and business strategy: from developing predictive models in critical sectors (energy, healthcare, telco) to leading organizations that deploy AI at scale.
 
 ---
 

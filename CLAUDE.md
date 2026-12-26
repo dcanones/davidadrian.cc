@@ -1,6 +1,6 @@
 # davidadrian.cc
 
-Personal website and blog for David Adrián Cañones — CTO & Co-Founder at WhiteBox. Built with Hugo + Blowfish theme, deployed via GitHub Pages.
+Personal website and blog for David Cañones — CTO & Co-Founder at WhiteBox. Built with Hugo + Blowfish theme, deployed via GitHub Pages.
 
 ## Tech stack
 
