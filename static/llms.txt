@@ -5,8 +5,8 @@
 ## About
 
 - Name: David Cañones Castellano (also known as David Adrián)
-- Role: CTO & Co-Founder
-- Companies: WhiteBox (AI & Software consulting), DataMarket (DaaS platform), FEN Technology (Deep-tech R&D funding)
+- Role: CTO & Co-Founder at WhiteBox (AI & Software consulting)
+- Other roles: CDO & Co-Founder at DataMarket (DaaS platform), Partner & Investor at FEN Technology (Deep-tech R&D funding)
 - Location: Madrid, Spain
 - Website: https://davidadrian.cc
 - LinkedIn: https://www.linkedin.com/in/davidadrian/

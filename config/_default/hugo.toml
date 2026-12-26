@@ -2,9 +2,9 @@ baseURL = "https://davidadrian.cc/"
 defaultContentLanguage = "en"
 theme = "blowfish"
 enableRobotsTXT = true
+summaryLength = 30
 [pagination]
   pagerSize = 10
-summaryLength = 30
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

@@ -1,6 +1,8 @@
 locale = "en"
 label = "English"
 weight = 1
+# Top-level keys must stay above the first table header.
+title = "David Cañones"
 
 [params.author]
   name = "David Cañones"
@@ -12,5 +14,3 @@ weight = 1
     { github = "https://github.com/dcanones" },
     { linkedin = "https://www.linkedin.com/in/davidadrian/" },
   ]
-
-title = "David Cañones"
