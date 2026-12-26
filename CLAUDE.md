@@ -23,6 +23,18 @@ conda run -n hugo_env hugo --minify
 conda run -n hugo_env hugo server -D
 ```
 
+## Design system
+
+Colours, fonts and radii come from the mirror in `../dcanones-brandbook`. To update them:
+
+```bash
+scripts/sync-design-system.sh [path-to-dcanones-brandbook]
+```
+
+Do not edit `assets/css/design-tokens.css` or `static/css/fonts/`: the script writes them.
+`assets/css/schemes/brandbook.css` repeats token values as RGB triplets for the theme; check it by hand after a sync.
+The social card source and its render command are in `scripts/social-card.html`.
+
 ## Project structure
 
 ```
@@ -41,8 +53,10 @@ content/
       *.png/jpg           # Other images, referenced relatively
   cv/index.md             # CV page
 assets/
+  css/design-tokens.css   # Generated design tokens (do not edit)
   css/custom.css          # Custom CSS overrides
   img/author.jpg          # Profile photo
+  img/social-card.png     # Default og:image (params.images)
 
 layouts/
   partials/article-link/
@@ -99,5 +113,6 @@ aliases:
 - **Hugo extended required**: Blowfish uses SCSS. Always use the `extended` build.
 - **`unsafe = true`**: Set in goldmark renderer to handle any remaining HTML in content.
 - **Thumbnails hidden globally**: The `layouts/partials/article-link/simple.html` override removes thumbnails from all list views. Feature images still work for OG/social cards.
-- **Custom CSS**: `assets/css/custom.css` centers `figure` and `figcaption` elements.
+- **Custom CSS**: `assets/css/custom.css` styles the site on the design tokens' semantic variables.
+- **Default og:image**: set with `images` in `params.toml`, not `defaultSocialImage`, which adds a second image tag to posts that have `feature.*`.
 - **Theme customization is frozen against upgrades**: `layouts/partials/article-link/simple.html`, `home/profile.html`, `recent-articles/list.html`, and `recent-articles/main.html` are forks that carry the brandbook design (styled by `assets/css/custom.css`). They are intentionally not refreshed when the theme submodule is updated — check them by hand against upstream if a theme upgrade ships fixes worth porting.
