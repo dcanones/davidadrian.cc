@@ -2,7 +2,7 @@
 
 <article class="article-item relative {{ if $constrainItemsWidth }}max-w-prose{{ end }}">
   <div class="article-item-inner">
-    <div class="article-item-meta relative z-10 text-neutral-400 dark:text-neutral-500">
+    <div class="article-item-meta relative z-10">
       {{ partial "article-meta/basic.html" . }}
     </div>
     <header>
@@ -13,10 +13,10 @@
           {{ else }}
             href="{{ .RelPermalink }}"
           {{ end }}
-          class="not-prose before:absolute before:inset-0 text-neutral-800 dark:text-neutral">
+          class="not-prose before:absolute before:inset-0">
           {{ .Title | emojify }}
           {{ if .Params.externalUrl }}
-            <span class="text-xs text-neutral-400 dark:text-neutral-500 align-super">&#8599;</span>
+            <span class="text-xs align-super">&#8599;</span>
           {{ end }}
         </a>
       </h2>
@@ -28,7 +28,7 @@
       {{ partial "extend-article-link.html" . }}
     {{ end }}
     {{ if .Params.showSummary | default (site.Params.list.showSummary | default false) }}
-      <p class="article-item-summary text-neutral-500 dark:text-neutral-400">
+      <p class="article-item-summary">
         {{ .Summary | plainify | truncate 160 }}
       </p>
     {{ end }}
