@@ -1,0 +1,48 @@
+<!doctype html>
+<!--
+  Source of assets/img/social-card.png (1200x630). Render from the repository root:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=5000 --screenshot="$PWD/assets/img/social-card.png" "file://$PWD/scripts/social-card.html"
+-->
+<html data-theme="dark">
+<meta charset="utf-8">
+<link rel="stylesheet" href="../assets/css/design-tokens.css">
+<style>
+  /* The font URLs in the tokens file resolve only from the built site. */
+  @font-face { font-family: "Card Sans"; src: url("../static/css/fonts/Inter-latin.woff2"); font-weight: 300 800; }
+  @font-face { font-family: "Card Mono"; src: url("../static/css/fonts/JetBrainsMono-latin.woff2"); font-weight: 300 700; }
+  html, body { margin: 0; }
+  body {
+    display: flex;
+    align-items: center;
+    gap: var(--space-9);
+    box-sizing: border-box;
+    width: 1200px;
+    height: 630px;
+    padding: 0 96px;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: "Card Sans";
+    overflow: hidden;
+  }
+  img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    background: var(--white);
+    outline: 3px solid var(--accent);
+    outline-offset: 6px;
+  }
+  h1 { margin: 0; font-size: 84px; font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; white-space: nowrap; }
+  hr { width: 80px; height: 4px; margin: var(--space-6) 0; border: 0; background: var(--accent); }
+  p { margin: 0; font-family: "Card Mono"; font-size: 28px; line-height: 1.5; color: var(--ink-muted); }
+  .domain { margin-top: var(--space-7); font-size: 24px; color: var(--link); }
+</style>
+<img src="../assets/img/author.jpg" alt="">
+<div>
+  <h1>David Cañones</h1>
+  <hr>
+  <p>CTO &amp; Co-Founder<br>at WhiteBox</p>
+  <p class="domain">davidadrian.cc</p>
+</div>
+</html>

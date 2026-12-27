@@ -28,17 +28,17 @@
         </div>
       {{ end }}
     {{ end }}
-    <h1 class="profile-name text-neutral-900 dark:text-neutral">
+    <h1 class="profile-name">
       {{ .Site.Params.Author.name | default .Site.Title }}
     </h1>
     <div class="profile-accent" aria-hidden="true"></div>
     {{ with .Site.Params.Author.headline }}
-      <h2 class="profile-headline text-neutral-500 dark:text-neutral-400">
+      <h2 class="profile-headline">
         {{ . | markdownify }}
       </h2>
     {{ end }}
     {{ with .Site.Params.Author.bio }}
-      <p class="profile-bio text-neutral-600 dark:text-neutral-300">
+      <p class="profile-bio">
         {{ . | markdownify }}
       </p>
     {{ end }}
