@@ -21,14 +21,14 @@
   --color-primary-700: 10, 122, 112; /* teal-dark */
   --color-primary-800: 20, 53, 59; /* accent-soft (dark) */
   --color-primary-900: 20, 53, 59; /* accent-soft (dark) */
-  --color-secondary-50: 250, 249, 247; /* paper-warm */
-  --color-secondary-100: 245, 245, 247; /* paper */
-  --color-secondary-200: 229, 231, 235; /* mist */
-  --color-secondary-300: 209, 213, 219; /* mist-dark */
-  --color-secondary-400: 156, 163, 175; /* slate-light */
-  --color-secondary-500: 75, 85, 99; /* gray-600 */
-  --color-secondary-600: 75, 85, 99; /* gray-600 */
-  --color-secondary-700: 51, 51, 73; /* graphite-line */
-  --color-secondary-800: 30, 30, 52; /* graphite-raised */
-  --color-secondary-900: 26, 26, 46; /* graphite */
+  --color-secondary-50: var(--color-neutral-50);
+  --color-secondary-100: var(--color-neutral-100);
+  --color-secondary-200: var(--color-neutral-200);
+  --color-secondary-300: var(--color-neutral-300);
+  --color-secondary-400: var(--color-neutral-400);
+  --color-secondary-500: var(--color-neutral-500);
+  --color-secondary-600: var(--color-neutral-600);
+  --color-secondary-700: var(--color-neutral-700);
+  --color-secondary-800: var(--color-neutral-800);
+  --color-secondary-900: var(--color-neutral-900);
 }
