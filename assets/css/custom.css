@@ -155,6 +155,10 @@ main a.rounded-full[href*="/tags/"] > span {
   color: var(--link);
 }
 
+main a.rounded-full[href*="/tags/"]:hover {
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
 /* Profile header */
 .profile-avatar {
   width: 160px;
@@ -316,6 +320,12 @@ pre:focus-visible {
   outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
   border-radius: var(--radius-xs);
+}
+
+/* Both sit in a parent with overflow: hidden, which clips an outer ring. */
+.highlight-wrapper pre:focus-visible,
+.toc-inside summary:focus-visible {
+  outline-offset: -2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
